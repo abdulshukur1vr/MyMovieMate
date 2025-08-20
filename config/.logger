@@ -1,0 +1,7 @@
+{
+"logs_dir" : "logs",
+"logs_filename" : "MyMovieMate.log",
+"logs_loglevel" : "info",
+"logs_maxfilesize" : "2MB",
+"logs_maxfiles" : "10"
+}

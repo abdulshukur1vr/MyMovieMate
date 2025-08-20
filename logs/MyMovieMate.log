@@ -1,0 +1,804 @@
+2025-08-20 09:21:45,484 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 09:21:45,485 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 09:21:45,485 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 09:21:45,620 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 09:21:47,287 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 09:21:47,324 - MyMovieMateLogger - INFO - text for prepping embedding 0        Duck the Halls: A Mickey Mouse Christmas Speci...
+1        Ernest Saves Christmas comedy Santa Claus pass...
+2        Ice Age: A Mammoth Christmas animation>comedy>...
+3        The Queen Family Singalong musical This is rea...
+4        The Beatles: Get Back docuseries>historical>mu...
+                               ...                        
+22993    Pride Of The Bowery comedy New York City stree...
+22994    Planet Patrol s This is Earth, 2100AD - and th...
+22995    Outpost action In war-torn Eastern Europe, a w...
+22996    Maradona: Blessed Dream drama>sports The serie...
+22997    Harry Brown action>drama>suspense Harry Brown,...
+Length: 22998, dtype: object
+2025-08-20 09:21:47,324 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 09:21:47,324 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 09:21:47,728 - MyMovieMateLogger - ERROR - failed to generate embeddings.
+2025-08-20 09:21:47,732 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 09:21:52,381 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 09:24:05,904 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 09:24:05,904 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 09:24:05,904 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 09:24:06,035 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 09:24:07,653 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 09:24:07,693 - MyMovieMateLogger - INFO - text for prepping embedding 0        Duck the Halls: A Mickey Mouse Christmas Speci...
+1        Ernest Saves Christmas comedy Santa Claus pass...
+2        Ice Age: A Mammoth Christmas animation>comedy>...
+3        The Queen Family Singalong musical This is rea...
+4        The Beatles: Get Back docuseries>historical>mu...
+                               ...                        
+22993    Pride Of The Bowery comedy New York City stree...
+22994    Planet Patrol s This is Earth, 2100AD - and th...
+22995    Outpost action In war-torn Eastern Europe, a w...
+22996    Maradona: Blessed Dream drama>sports The serie...
+22997    Harry Brown action>drama>suspense Harry Brown,...
+Length: 22998, dtype: object
+2025-08-20 09:24:07,693 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 09:24:07,693 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 09:24:08,094 - MyMovieMateLogger - ERROR - failed to generate embeddings.
+2025-08-20 09:24:08,098 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 09:24:17,079 - MyMovieMateLogger - INFO - user Query: comedy movies
+2025-08-20 09:24:38,253 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 09:31:46,062 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 09:31:46,062 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 09:31:46,062 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 09:31:46,190 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 09:31:47,848 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 09:31:47,849 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 09:31:47,849 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 09:31:47,884 - MyMovieMateLogger - ERROR - failed to generate embeddings.
+2025-08-20 09:31:47,885 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 09:31:52,169 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 09:32:43,598 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 09:32:43,598 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 09:32:43,598 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 09:32:43,732 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 09:32:45,372 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 09:32:45,373 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 09:32:45,374 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 11:21:39,027 - MyMovieMateLogger - ERROR - failed to generate embeddings.
+2025-08-20 11:21:39,032 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 11:50:43,317 - MyMovieMateLogger - INFO - user Query: comedy movies
+2025-08-20 11:52:37,073 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 11:56:44,399 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 11:56:44,399 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 11:56:44,399 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 11:56:44,537 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 11:56:46,488 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 11:56:46,489 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 11:56:46,489 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 11:56:46,992 - MyMovieMateLogger - ERROR - failed to generate embeddings.
+2025-08-20 11:56:46,996 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 12:00:13,701 - MyMovieMateLogger - INFO - user Query: exit
+2025-08-20 12:02:40,456 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:02:40,456 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:02:40,456 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:02:40,583 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:02:42,196 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:02:42,197 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 12:02:42,197 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 12:02:42,625 - MyMovieMateLogger - ERROR - exception occured while generating embeddings. module 'mpmath' has no attribute 'rational'
+2025-08-20 12:02:42,629 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 12:02:44,398 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 12:05:44,158 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:05:44,159 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:05:44,159 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:05:44,341 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:05:47,158 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:05:47,159 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 12:05:47,159 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 12:09:15,384 - MyMovieMateLogger - ERROR - exception occured while generating embeddings. SentenceTransformer.stop_multi_process_pool() missing 1 required positional argument: 'pool'
+2025-08-20 12:09:15,391 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 12:09:26,182 - MyMovieMateLogger - INFO - user Query: comedy movies
+2025-08-20 12:11:15,692 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:11:15,692 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:11:15,692 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:11:15,838 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:11:17,867 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:11:17,867 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 12:11:17,867 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 12:14:28,033 - MyMovieMateLogger - ERROR - exception occured while generating embeddings. 'numpy.ndarray' object has no attribute 'empty'
+2025-08-20 12:14:28,039 - MyMovieMateLogger - ERROR - failed to prepre embeddings
+2025-08-20 12:19:04,705 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 12:19:34,357 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:19:34,357 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:19:34,357 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:19:34,498 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:19:36,435 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:19:36,435 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 12:19:36,435 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 12:22:44,723 - MyMovieMateLogger - INFO - saving corpus embedding at embeddings/corpus_embeddings.npy
+2025-08-20 12:22:44,737 - MyMovieMateLogger - INFO - successfully saved corpus embedding at corpus_embeddings.npy
+2025-08-20 12:22:44,739 - MyMovieMateLogger - INFO - Embeddings prepared successfully
+2025-08-20 12:23:01,426 - MyMovieMateLogger - INFO - user Query: comedy movies
+2025-08-20 12:28:01,066 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:28:01,066 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:28:01,066 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:28:01,209 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:28:03,147 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:28:03,147 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 12:28:03,148 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 12:29:45,244 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:29:45,244 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:29:45,244 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:29:45,372 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:29:47,006 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:29:47,007 - MyMovieMateLogger - ERROR - error loading corpus embeddings. [Errno 2] No such file or directory: 'embeddings/corpus_embeddings.npy'
+2025-08-20 12:29:47,007 - MyMovieMateLogger - INFO - trying to generate corpus embeddings...
+2025-08-20 12:32:45,397 - MyMovieMateLogger - INFO - saving corpus embedding at embeddings/corpus_embeddings.npy
+2025-08-20 12:32:45,412 - MyMovieMateLogger - INFO - successfully saved corpus embedding at embeddings/corpus_embeddings.npy
+2025-08-20 12:32:45,414 - MyMovieMateLogger - INFO - Embeddings prepared successfully
+2025-08-20 12:33:30,670 - MyMovieMateLogger - INFO - user Query: comedy movies
+2025-08-20 12:33:31,242 - MyMovieMateLogger - INFO - query embedding [-5.23954257e-02 -1.01443775e-01 -6.18284978e-02  3.45018655e-02
+ -3.99939306e-02  6.01450950e-02  1.10119343e-01  3.13824192e-02
+  5.83806038e-02 -4.98369336e-02  3.22911851e-02  1.29971979e-02
+ -4.80946004e-02  6.95934370e-02 -1.19413845e-02  1.31072439e-02
+  6.31647557e-02 -4.47355807e-02 -3.73860146e-03 -7.65177384e-02
+  9.93595645e-03  2.77241301e-02  4.50446382e-02  4.08836361e-03
+ -3.08334082e-02 -2.61370689e-02 -1.41870475e-03 -8.11497495e-03
+ -1.20034657e-01 -6.96171746e-02  7.07662292e-03  7.84359649e-02
+ -4.58955988e-02  3.14068445e-03 -1.23970648e-02 -5.66884428e-02
+  2.35747825e-02  7.46022463e-02 -4.73775668e-03  3.57705802e-02
+ -4.85071726e-02 -6.42736033e-02  3.72269191e-02 -1.19461231e-02
+  1.25487223e-01 -3.63380387e-02  8.03720951e-03  2.78855991e-02
+  5.28801046e-02  8.26352090e-02 -2.47879624e-02  1.06546633e-01
+ -8.45662504e-02  5.55882752e-02  1.98531989e-02 -3.36631723e-02
+ -3.77314836e-02  7.06286309e-03  3.00705284e-02 -3.65337655e-02
+  3.17365825e-02 -8.31970647e-02  5.79215167e-03 -1.69840083e-03
+  2.70525161e-02 -2.47556139e-02  6.72768615e-03  6.91810772e-02
+ -3.17307636e-02  1.49810445e-02 -5.60777299e-02  1.38297386e-03
+ -8.31842888e-03  6.12616427e-02  2.62273569e-02 -5.80154546e-03
+ -2.41165068e-02  2.53111813e-02 -1.69589408e-02 -1.14151813e-01
+ -4.43783887e-02 -1.04953706e-01 -3.87944058e-02 -2.73616519e-02
+ -1.49909845e-02 -9.57940985e-03  3.03691737e-02  4.54852395e-02
+ -8.76205042e-02  5.00626750e-02 -5.58529124e-02 -2.45999899e-02
+  1.82208456e-02  4.48454730e-02 -4.99574356e-02 -2.25230474e-02
+ -4.98725362e-02 -7.79607445e-02  3.77853699e-02  2.16736585e-01
+  1.32235289e-02 -1.79075804e-02  2.51473598e-02 -1.09337131e-02
+  1.00679785e-01  3.31771858e-02  8.16571619e-03 -2.19157618e-02
+  7.18802884e-02 -2.68216394e-02 -1.58353616e-02  1.87161658e-02
+  8.93680379e-02 -2.20568161e-02  1.03756048e-01 -3.13936244e-03
+  7.44335279e-02 -4.23874818e-02  1.85214877e-02 -3.56356869e-03
+  7.26512820e-02  4.39370703e-03 -1.10773686e-02  2.34603416e-02
+ -6.04695752e-02  7.12705171e-03 -1.82999615e-02 -1.78517037e-33
+  2.56669819e-02 -7.21766949e-02  3.55831310e-02 -5.18244132e-03
+ -1.42343305e-02  2.22731829e-02  1.72316264e-02 -1.56763978e-02
+ -1.47085385e-02 -7.21789477e-03 -3.53374295e-02 -5.05006090e-02
+ -7.83226639e-02 -4.62380014e-02  5.76355420e-02  1.00030407e-01
+ -3.13045830e-02  3.73424925e-02  1.13582825e-02 -5.15678562e-02
+ -4.49478514e-02  3.93412821e-02 -1.60439815e-02  1.92268509e-02
+ -6.73347116e-02 -7.06263334e-02  4.05849740e-02 -4.57990617e-02
+  8.80261585e-02  4.97877970e-02 -3.22637595e-02  7.25172237e-02
+  3.96801643e-02 -3.29520367e-02  9.93086472e-02 -3.50636169e-02
+ -8.37068483e-02 -5.57588376e-02 -5.56451548e-03  2.08671000e-02
+ -4.60443608e-02  2.97391061e-02 -1.17857113e-01  5.53693995e-02
+  2.02439842e-03  3.38254422e-02  8.58019888e-02  4.32760194e-02
+ -7.16256723e-02  9.06657651e-02 -1.21188406e-02  1.70376396e-03
+  1.45091694e-02 -5.54490015e-02 -1.59777328e-02  2.10845843e-02
+  2.30052117e-02 -6.97890073e-02  8.15417618e-02 -8.83441046e-02
+  1.36687467e-02  8.19822326e-02 -4.05211337e-02 -8.94384924e-03
+ -3.22984569e-02  8.90881717e-02  5.40739149e-02 -4.31267619e-02
+  1.25883771e-02 -1.68592650e-02 -8.45145341e-03  7.44134188e-02
+  6.14828952e-02 -4.59317900e-02 -3.63083370e-03  2.64907107e-02
+ -9.56803281e-03 -3.24140415e-02 -1.13193415e-01 -4.66999132e-03
+ -6.90258900e-03 -2.42649224e-02 -5.95126636e-02 -8.83574877e-03
+ -4.70914729e-02 -7.93022066e-02 -2.80013811e-02 -1.09896213e-01
+  2.78945435e-02  3.53959054e-02 -5.12601100e-02 -6.91001788e-02
+  7.25124255e-02 -3.42078954e-02  1.31245852e-02  3.32023008e-33
+ -1.59929250e-03 -2.19432916e-02 -1.50381640e-01  6.75844848e-02
+  8.81997794e-02  8.83197319e-03 -2.89963931e-02 -6.52904883e-02
+  8.80986899e-02 -8.60619452e-03 -6.18845597e-02 -2.59490423e-02
+  5.58981299e-02 -2.69029127e-03  7.25627393e-02 -6.22052029e-02
+  6.31395653e-02 -4.66583036e-02 -2.97483020e-02  3.84918302e-02
+  4.22625467e-02 -1.25555163e-02  5.22383396e-03 -1.88542008e-02
+  1.74734881e-03  9.37676877e-02 -2.91252900e-02 -1.32993525e-02
+ -5.14716692e-02  2.75310059e-03 -6.37270836e-03  3.27952988e-02
+ -2.84837727e-02  5.27338125e-02 -7.68687874e-02  7.41701499e-02
+  4.15801257e-02 -6.77999982e-04 -1.36119863e-02 -4.05828357e-02
+  2.96431426e-02 -1.42955985e-02  2.98950542e-02  1.17636941e-01
+ -1.27085391e-02 -2.73994729e-02 -1.30886659e-02  3.70804481e-02
+ -5.22172488e-02  5.07266552e-04 -1.12258993e-01  2.22172327e-02
+ -1.46418829e-02 -3.84688936e-02  6.52448758e-02 -5.45803122e-02
+ -3.50848213e-02  1.27389310e-02 -3.00484877e-02  1.44501403e-02
+ -6.78975508e-02 -2.13504210e-02  3.54767172e-03 -3.65562998e-02
+ -9.27938223e-02 -1.50775323e-02 -2.23413650e-02  3.75621356e-02
+ -1.19419601e-02 -1.67510882e-02  4.71106209e-02  1.54626938e-02
+ -1.59852654e-02  1.84267350e-02 -5.57211563e-02  3.14150043e-02
+ -1.43398466e-02  1.67106055e-02 -1.54896891e-02 -7.54325278e-03
+  3.27932835e-02 -2.20811926e-02  2.41194200e-02  7.07571059e-02
+ -5.73377460e-02  4.96625379e-02  6.73857033e-02  9.50279236e-02
+  8.81813117e-04  6.33518845e-02  2.56627463e-02 -2.45750472e-02
+  9.42464173e-02 -5.93132600e-02 -4.16974574e-02 -1.20812542e-08
+ -1.32969161e-02 -1.09514669e-02 -5.82630280e-03 -2.10307743e-02
+ -4.49636718e-03 -1.88713949e-02  1.54182427e-02  1.30993456e-01
+  5.19794300e-02 -1.93349440e-02 -2.92935260e-02  4.28366624e-02
+  1.01088271e-01  3.63279507e-02 -2.98651354e-03  5.86162582e-02
+  6.86221346e-02 -2.22926065e-02 -3.93168442e-02  2.12998632e-02
+ -3.51576060e-02  2.52392795e-02  1.11435987e-01  3.55897620e-02
+ -6.23171069e-02 -4.58607305e-04  2.91539952e-02 -2.71562263e-02
+  5.79770207e-02  1.02993146e-01 -7.38318264e-03  9.71070081e-02
+ -3.16875428e-02 -2.94149853e-02  5.06747812e-02 -2.29333770e-02
+  6.13645501e-02 -1.26566617e-02  4.91250213e-03 -1.13130221e-02
+ -4.04319055e-02  2.56649703e-02  5.03463335e-02 -4.67989445e-02
+  5.77756502e-02  3.49150039e-02  8.76905024e-02 -6.48162067e-02
+ -3.94870993e-03 -6.48919418e-02 -2.90158726e-02  3.76586281e-02
+ -2.12934427e-02  3.04723601e-03  3.27242948e-02  2.52003036e-02
+ -1.99053548e-02  5.32011129e-02 -9.41869095e-02  5.33534177e-02
+  6.18930310e-02 -3.36357877e-02  9.46311355e-02 -1.59058981e-02]
+2025-08-20 12:33:31,275 - MyMovieMateLogger - INFO - scores [0.29460314 0.20776403 0.2738465  ... 0.31488857 0.1218296  0.2967009 ]
+2025-08-20 12:33:31,276 - MyMovieMateLogger - INFO - scores [ 6463 22888 21693 22887 20608]
+2025-08-20 12:33:31,296 - MyMovieMateLogger - INFO -       movie_or_serie                       title         director  ...                         gender_type                                        description                 channel_streaming
+6463           Movie              Something Huge     Carlo Padial  ...  comedies>independent>international  A director and a comedian want to shoot the "c...                     netflix-shows
+22888          Movie  Date Night: Making a Scene       Shawn Levy  ...                              comedy                         Date Night: Making a Scene  amazon-prime-movies-and-tv-shows
+21693          Movie               Entertainment    Rick Alverson  ...                              comedy  Same Day As Theaters. "A twisted existential c...  amazon-prime-movies-and-tv-shows
+22887          Movie  Date Night: World Premiere       Shawn Levy  ...                              comedy                         Date Night: World Premiere  amazon-prime-movies-and-tv-shows
+20608          Movie              Not That Funny  Lauralee Farrer  ...                        comedy>drama  A love story about a woman who "just wants som...  amazon-prime-movies-and-tv-shows
+
+[5 rows x 11 columns]
+2025-08-20 12:36:23,889 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:36:23,889 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:36:23,889 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:36:24,036 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:36:26,102 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:36:26,127 - MyMovieMateLogger - INFO - Embeddings prepared successfully
+2025-08-20 12:36:36,993 - MyMovieMateLogger - INFO - user Query: suggest netflix comedy movies
+2025-08-20 12:36:38,284 - MyMovieMateLogger - INFO - query embedding [-1.63288098e-02 -2.02040300e-01 -3.78662013e-02  1.91974491e-02
+  1.59903504e-02  9.15920511e-02  6.18102066e-02  1.09100128e-02
+  2.21234597e-02 -2.93840822e-02 -9.72006936e-03  7.04987571e-02
+ -7.91286230e-02  8.80742446e-02 -1.41384900e-02 -2.20444053e-02
+  9.29018185e-02 -6.81480840e-02  5.53480424e-02 -4.34632190e-02
+  3.41442451e-02  2.70775706e-02  4.48574275e-02 -2.35778280e-02
+ -2.13937499e-02 -1.30866887e-02 -2.20596734e-02 -7.50117330e-03
+ -1.10068470e-01 -1.32541973e-02  3.70026641e-02  1.14597321e-01
+ -1.08348727e-01 -7.59941190e-02  5.17348573e-03 -9.40997899e-02
+ -1.93135552e-02  4.03138585e-02  8.34227167e-03  3.00981477e-02
+ -2.26469599e-02 -2.44105551e-02  6.00909404e-02 -6.90156640e-03
+  7.56751522e-02 -9.25822183e-02  1.52467890e-02 -8.39707733e-04
+  6.42035529e-02  9.28707197e-02 -1.86942201e-02  1.17190465e-01
+ -4.84399870e-02  3.43709136e-03 -2.62003522e-02 -4.12961505e-02
+ -6.44905269e-02  1.62207168e-02  6.45576045e-02 -1.03783250e-01
+  2.78572161e-02 -9.18938443e-02  2.39237975e-02 -2.40874197e-02
+  1.31093105e-03  7.25253299e-03 -2.49730982e-03  6.60126880e-02
+  8.40477552e-03  7.39596039e-02 -9.32495743e-02  4.37621474e-02
+ -1.85496546e-02  7.20371455e-02  2.41734460e-02  3.44034308e-03
+ -4.16575260e-02 -1.76556073e-02 -5.14173061e-02 -5.43200634e-02
+ -8.42259973e-02 -6.43161386e-02  1.61782019e-02 -3.08440328e-02
+ -7.43501645e-04 -9.57719225e-04  5.62859997e-02  3.70552088e-03
+ -8.40095878e-02  9.83884465e-03 -3.83984931e-02  1.05512366e-02
+  2.49402151e-02  6.18257225e-02 -7.90114403e-02  2.66547892e-02
+ -5.49311936e-03 -5.80318794e-02 -1.84739120e-02  1.06221877e-01
+  1.91918928e-02 -2.13157665e-02  4.08936897e-03 -2.79311519e-02
+  3.26725580e-02  2.97236126e-02  3.18876579e-02  2.30929516e-02
+  1.23673782e-01 -3.30021158e-02 -1.59200151e-02  5.37594408e-02
+  3.69074196e-02 -6.60830643e-03  8.03754479e-02 -6.11918792e-03
+  7.67926276e-02 -5.38593121e-02  8.28690156e-02  8.39036331e-02
+  4.24387753e-02  2.69942302e-02 -2.44265981e-02  1.39910411e-02
+ -7.92494882e-03  1.55998385e-02 -2.08554901e-02 -2.90978382e-34
+ -2.41592955e-02 -5.86756915e-02  2.67602745e-02 -7.25617558e-02
+  1.35111064e-02  4.45386432e-02  4.46764641e-02  3.01862992e-02
+ -5.06919473e-02 -3.59581560e-02 -5.21508791e-02  2.06199056e-03
+ -5.52081689e-02 -6.51141033e-02 -2.47890651e-02 -7.17428094e-03
+ -7.33187888e-03  3.94221023e-02  1.74181052e-02 -7.28839114e-02
+ -5.64884162e-03  3.75070609e-02 -9.95905697e-03 -4.38482910e-02
+ -4.84780185e-02 -1.32822573e-01 -1.62178800e-02 -3.30613591e-02
+  1.34989172e-01  3.14704515e-02 -4.75491062e-02  6.54044971e-02
+  7.96744134e-03 -6.79641068e-02  2.92465817e-02 -1.49849169e-02
+ -9.17070135e-02 -2.14879997e-02  5.27790701e-03 -2.19050478e-02
+ -1.77016966e-02  2.47820783e-02 -1.27470791e-01  2.72016432e-02
+  4.47783992e-02 -7.23095192e-03  7.95390680e-02  5.76980449e-02
+ -8.14152732e-02  2.72719525e-02 -2.81897373e-02 -3.00105661e-03
+ -1.89746208e-02 -8.51750225e-02 -6.27799565e-03  3.53175141e-02
+ -2.80415565e-02 -2.38381978e-03  7.51373544e-02 -6.94229603e-02
+  2.80316118e-02 -2.36933753e-02 -6.33877665e-02 -5.35633489e-02
+ -5.23389466e-02  6.45408928e-02  1.07095763e-01  1.04235271e-02
+ -3.18944640e-02  9.32721328e-03 -1.30730327e-02  1.06249824e-01
+  9.54554453e-02  2.91847251e-03 -1.00711444e-02  6.67344704e-02
+ -1.58318598e-02 -6.69087544e-02 -4.99880835e-02  3.21384752e-03
+  4.74786274e-02 -5.07171871e-03 -4.59533334e-02 -2.57899170e-04
+ -7.88259655e-02 -7.96193331e-02  4.20267284e-02 -8.68208334e-02
+ -1.89225897e-02 -9.41165432e-04 -1.95276625e-02 -1.39925806e-02
+  3.34764980e-02 -1.07474392e-02  5.44202998e-02  1.57132169e-33
+  3.61715667e-02 -4.96834964e-02 -1.15495190e-01  1.22035891e-02
+  6.65461496e-02  1.13897147e-02 -8.88688490e-02 -9.15310457e-02
+  7.36391544e-02 -3.10517456e-02 -2.83321589e-02 -5.14550880e-02
+ -3.81263457e-02  1.46258529e-02  4.37357500e-02 -7.11680874e-02
+ -1.29012496e-03 -4.27190587e-02 -4.94644092e-03  5.17454892e-02
+  4.18719053e-02  5.24293967e-02 -1.72167849e-02 -1.28758503e-02
+  8.73897225e-02  5.57124726e-02 -3.63237560e-02  5.14120609e-02
+ -7.34975561e-02  3.02721951e-02 -3.16073075e-02  3.11300661e-02
+ -1.92662459e-02  4.55213003e-02 -6.24878369e-02  2.54696719e-02
+ -9.54173319e-03 -1.19679114e-02 -5.41691147e-02  3.07131950e-02
+  4.23041955e-02 -1.82775408e-02  4.47077751e-02  2.58820541e-02
+  4.91021872e-02 -3.00389584e-02 -2.96259802e-02  4.44153026e-02
+ -5.75887039e-03 -1.07634477e-02 -4.11754698e-02  2.11279560e-02
+ -4.73194569e-02 -2.11925432e-02  4.48648483e-02 -1.90266296e-02
+  5.54933511e-02 -4.17061709e-03  2.12764256e-02  8.60191789e-03
+ -7.33497068e-02 -1.33558000e-02  5.18389326e-03 -1.78505033e-02
+ -1.63852610e-02 -5.02947271e-02  4.51436341e-02  4.65492383e-02
+  2.59407256e-02 -8.40593595e-03  1.63506325e-02 -2.45513264e-02
+  2.58519817e-02 -3.06745954e-02  2.46020965e-02  4.25757281e-02
+  6.30269721e-02  1.45182032e-02 -3.91821489e-02  1.83550455e-02
+  5.03280573e-02  5.78702539e-02  2.61707492e-02  2.21026894e-02
+  2.18915846e-02  1.07943732e-02  7.94074982e-02  5.82712255e-02
+ -2.08912995e-02  5.83726726e-02  2.04109270e-02 -6.05916157e-02
+  6.17557354e-02 -6.06595688e-02 -2.29767486e-02 -1.14853167e-08
+ -3.04906890e-02 -5.36688454e-02 -3.51223536e-02  8.97182599e-02
+  4.52310685e-03 -4.00256775e-02 -9.25354101e-03  6.48855492e-02
+  4.63955328e-02 -6.67038485e-02  9.60130990e-03 -1.98378656e-02
+  9.04187262e-02  7.00344071e-02  5.07058501e-02  5.45508415e-02
+  1.07364327e-01 -4.87634242e-02 -1.55418878e-02  4.88534868e-02
+ -3.73395607e-02  2.56978404e-02  1.11444384e-01  2.36019529e-02
+ -4.44743522e-02  4.19613458e-02  2.95027290e-02 -7.74314031e-02
+  1.09742254e-01  1.17306590e-01 -4.02199961e-02  2.02992409e-02
+ -4.36813617e-03 -7.75221437e-02 -2.33804761e-03 -3.25619765e-02
+  3.04286443e-02 -2.27736663e-02 -5.10183461e-02 -3.94327193e-03
+  1.25661707e-02  7.24771153e-03  5.16534261e-02 -6.57610297e-02
+  1.05013780e-01  8.60917289e-03  8.56400579e-02 -4.44071665e-02
+  4.46702912e-02 -7.11049289e-02 -3.16945184e-03 -1.33810919e-02
+  3.06649394e-02 -3.04781068e-02  5.06696962e-02  3.08835786e-02
+ -1.58920847e-02  3.28607485e-02 -1.16473205e-01  2.75769196e-02
+  4.31769378e-02 -3.08014678e-05  4.84588370e-02  1.46258771e-02]
+2025-08-20 12:36:38,321 - MyMovieMateLogger - INFO - scores [0.19165438 0.22374535 0.27235135 ... 0.2478086  0.08673167 0.2760955 ]
+2025-08-20 12:36:38,322 - MyMovieMateLogger - INFO - scores [6463 7312 8293 8324 3235]
+2025-08-20 12:36:38,334 - MyMovieMateLogger - INFO -      movie_or_serie                             title             director  ...                         gender_type                                        description channel_streaming
+6463          Movie                    Something Huge         Carlo Padial  ...  comedies>independent>international  A director and a comedian want to shoot the "c...     netflix-shows
+7312        TV Show  Netflix Presents: The Characters  uninformed director  ...                            comedies  We asked eight up-and-coming comedians for the...     netflix-shows
+8293          Movie                    Getting Played        David Silberg  ...                   comedies>romantic  Tired of dealing with boyfriends who wrong the...     netflix-shows
+8324          Movie                         Good Kids          Chris McCoy  ...                comedies>independent  Four overachieving friends spend the summer af...     netflix-shows
+3235          Movie                          Holidate       John Whitesell  ...                   comedies>romantic  Fed up with being single on holidays, two stra...     netflix-shows
+
+[5 rows x 11 columns]
+2025-08-20 12:47:47,114 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:47:47,114 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:47:47,114 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:47:47,248 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:47:48,860 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:47:48,885 - MyMovieMateLogger - INFO - Embeddings prepared successfully
+2025-08-20 12:47:53,464 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 12:48:27,255 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:48:27,255 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:48:27,255 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:48:27,380 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:48:28,987 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:48:29,012 - MyMovieMateLogger - INFO - Embeddings prepared successfully
+2025-08-20 12:48:55,001 - MyMovieMateLogger - INFO - user Query: give me top action movies from hulu
+2025-08-20 12:48:55,577 - MyMovieMateLogger - INFO - query embedding [-1.04383662e-01 -1.21841148e-01 -3.33001167e-02 -4.70317081e-02
+  4.34638746e-02  9.21678916e-02  6.63375631e-02 -1.80522527e-03
+  2.73584928e-02 -2.36012768e-02  2.12549809e-02  7.43901730e-02
+ -6.39959052e-02  5.06293438e-02 -7.44970515e-03  3.46240588e-02
+  7.62802511e-02  1.78254023e-02  6.07413659e-03 -9.10183042e-02
+  5.89008853e-02 -1.29948156e-02  2.88441801e-03  6.49552932e-03
+  2.87117786e-03 -7.62368413e-03 -4.67121787e-02 -3.19127808e-03
+ -9.35123712e-02 -8.14580172e-02  5.73620759e-02 -8.14527087e-03
+  2.51481961e-02 -3.93313542e-02 -2.24619433e-02 -3.12503390e-02
+ -1.81813166e-02 -7.47190118e-02 -1.99390147e-02 -4.05178145e-02
+ -1.23945316e-02  1.84010416e-02  4.11558859e-02  1.16034783e-02
+  7.59321675e-02 -6.22711331e-02  3.17684212e-03 -8.07053521e-02
+  3.46610658e-02  4.02964465e-02 -3.03153992e-02  4.67613712e-02
+ -1.92456227e-02  2.16316953e-02  2.91622020e-02 -9.91301686e-02
+ -6.14212491e-02 -5.82784228e-02  7.56542012e-02 -6.87399954e-02
+ -2.03303830e-03 -2.88471263e-02 -5.46148643e-02 -8.55705440e-02
+  1.80436093e-02 -7.00666681e-02  8.12867656e-02 -1.48852961e-02
+ -2.41115466e-02  3.39957103e-02 -8.00915733e-02  1.33489957e-02
+ -4.28482704e-03 -4.19064872e-02  2.29241583e-03 -6.36258274e-02
+ -3.09365056e-02 -6.18178695e-02 -7.32798427e-02 -5.32743856e-02
+ -3.27742286e-02 -1.10076785e-01 -6.54565915e-02 -6.27448736e-03
+  6.78211078e-02  1.27001973e-02 -2.24977117e-02 -1.93523914e-02
+ -7.42381662e-02  3.34328897e-02 -1.10654511e-01  1.43163884e-03
+ -9.58171859e-03  2.58332901e-02  1.55275315e-03 -1.22975959e-02
+ -4.94262725e-02 -4.02854532e-02 -3.30294296e-02  4.99247238e-02
+  1.14449551e-02 -4.83824834e-02 -1.79392062e-02 -1.96307618e-03
+  8.65584984e-02 -2.24139318e-02  9.99705866e-02  4.70078178e-03
+  2.30459776e-02  2.61559337e-02 -4.14800905e-02 -2.29556058e-02
+  2.67384630e-02 -3.46702263e-02  7.38046169e-02  4.21450697e-02
+  8.77083614e-02  8.32064170e-03 -8.05909187e-03 -8.51278007e-02
+  4.48078662e-02 -1.00636268e-02  2.99322102e-02 -2.58904118e-02
+ -4.41694967e-02 -4.18229587e-02  1.80157907e-02 -7.05634887e-34
+  2.42361687e-02 -4.68961075e-02  5.86340539e-02  3.03874686e-02
+  4.32492059e-04 -5.68545097e-03  4.27742563e-02 -1.87887773e-02
+  1.74249173e-03  2.22439673e-02 -5.08910902e-02  4.32201289e-02
+ -6.04339391e-02 -4.34912182e-02  5.55428118e-03  1.44492807e-02
+  3.45486179e-02 -1.24271158e-02 -1.60491485e-02  1.85475722e-02
+ -9.30936635e-02  4.13565598e-02 -8.95630047e-02 -1.24692619e-02
+ -7.34817833e-02 -5.08619919e-02 -3.41046005e-02 -3.47088315e-02
+  1.19597167e-02  2.00713836e-02  3.97485308e-02 -2.00127922e-02
+  3.39539461e-02  5.93084469e-02  5.74300475e-02 -9.11278650e-03
+ -1.00864962e-01 -5.49132237e-03  1.43265855e-02 -2.90240478e-02
+  5.97438812e-02  3.57429124e-02 -9.31347758e-02  3.99463363e-02
+  1.88397092e-03  6.96163103e-02  1.87359247e-02  2.75753755e-02
+ -2.78404336e-02  1.03136756e-01  1.45182759e-02  4.23913747e-02
+ -5.15405263e-04 -3.95042188e-02  1.63390581e-02  3.64079215e-02
+  3.68810520e-02  3.50354239e-02  1.04904257e-01  1.43134575e-02
+ -3.03546153e-02 -1.06964884e-02 -3.29159852e-03 -6.06576400e-03
+ -9.69064012e-02  4.98296209e-02  8.39818195e-02  2.11232286e-02
+ -1.25519298e-02  8.20357502e-02 -6.44465238e-02  2.42342558e-02
+  1.07552316e-02 -5.35038486e-02  4.60792966e-02 -1.29432958e-02
+  4.55323271e-02 -6.84323311e-02 -1.66098233e-02 -1.00437636e-02
+  3.86929587e-02 -2.94275861e-02  8.65132734e-02  5.36462339e-03
+  2.35157297e-03 -3.74997370e-02 -2.43761018e-02 -7.86105394e-02
+  1.68348290e-02 -7.49097159e-03 -8.63885358e-02 -6.17290027e-02
+  7.72653520e-02 -1.15176616e-02  6.00384213e-02  1.48557305e-33
+  9.70118791e-02 -7.76679022e-03 -3.59990895e-02 -5.30667603e-02
+  2.38708407e-02  5.23905307e-02 -2.41948701e-02  1.91739425e-02
+  8.17700028e-02  7.75270164e-02  9.46184271e-04 -7.48157874e-02
+ -1.28483437e-02 -3.37870903e-02  1.47524446e-01 -8.51437226e-02
+ -5.88754006e-03 -1.72911212e-02 -1.11548500e-02  5.20989522e-02
+ -2.48437393e-02  6.16412833e-02 -2.39424165e-02 -2.92985747e-03
+  3.19793075e-02  2.74949484e-02 -3.09154671e-02  7.20789433e-02
+  3.58078331e-02 -1.08383298e-02 -2.55641807e-03 -6.77812770e-02
+ -3.36595923e-02  7.40046427e-02 -1.14149317e-01  4.87842523e-02
+  6.17060289e-02  5.28001748e-02 -4.02168222e-02 -1.45175739e-03
+  6.13597780e-02 -3.64544801e-02  4.26179804e-02  1.14034958e-01
+ -1.62895396e-02 -5.89838019e-03 -5.08925840e-02  7.67270550e-02
+ -1.25971094e-01  1.12563269e-02 -2.61673201e-02  9.76534188e-02
+ -9.32587758e-02 -4.58402447e-02  3.63298170e-02 -7.24277692e-03
+  8.36356282e-02 -8.80688988e-03  3.86354923e-02 -5.11201844e-02
+ -3.51383388e-02  2.16285083e-02 -8.55128840e-02  3.75570320e-02
+  4.85296268e-03  1.23872571e-02  4.77089174e-02  6.50441134e-03
+ -9.99234766e-02 -4.52451082e-03 -3.75760496e-02 -2.35461295e-02
+ -3.89487892e-02 -1.77404638e-02  1.66947711e-02 -3.37020564e-03
+  3.21819894e-02  6.21785223e-02  7.54574686e-02 -5.52891828e-02
+  1.19842421e-02  4.55111004e-02  2.62854248e-02  4.72177379e-02
+  6.31155148e-02  1.00825630e-01  3.05274278e-02  1.61186960e-02
+  2.03473624e-02  4.85677496e-02  1.22512383e-02 -6.77256333e-03
+  1.04754440e-01  3.49161588e-02 -2.77620628e-02 -1.32340974e-08
+ -7.06581026e-02  6.25971779e-02  4.05883342e-02 -6.90499693e-03
+ -2.69389176e-03 -7.48331938e-03 -7.24455118e-02  1.14708088e-01
+  1.03179753e-01  6.02987632e-02  5.31233437e-02  1.75534543e-02
+ -1.13090361e-02 -1.64242405e-02 -1.67482309e-02  3.70756164e-03
+  2.83389036e-02 -1.03947977e-02  3.47204087e-03  3.39831933e-02
+ -3.22961919e-02  4.55611460e-02  1.56164452e-01 -1.96894668e-02
+ -1.42643508e-02  3.72737125e-02  2.58189496e-02  5.09038977e-02
+  7.72882849e-02  1.04966633e-01  3.08237858e-02 -3.83385792e-02
+ -5.70305996e-03 -1.05253711e-01 -3.12563702e-02 -5.22102276e-03
+  4.28434014e-02 -6.68773949e-02 -3.39113958e-02  1.76418722e-02
+  1.25492811e-02  1.03891985e-02  2.68647112e-02 -2.75550187e-02
+  4.63068206e-03  8.15232471e-02  1.27591891e-02 -1.41055018e-01
+  4.58956547e-02 -4.43109050e-02 -4.77336012e-02 -1.36933737e-02
+ -2.54547764e-02  3.38001885e-02  2.19682381e-02  1.12409338e-01
+  3.57200019e-02 -4.87442985e-02  2.34981142e-02  2.13961042e-02
+  1.15335099e-01 -2.57673021e-02 -3.71432235e-03  8.60808268e-02]
+2025-08-20 12:48:55,612 - MyMovieMateLogger - INFO - scores [0.24411869 0.17508237 0.2097106  ... 0.2508838  0.1195188  0.27106783]
+2025-08-20 12:48:55,613 - MyMovieMateLogger - INFO - scores [10968 10914 22088 11488 22495]
+2025-08-20 12:48:55,622 - MyMovieMateLogger - INFO -       movie_or_serie               title             director  ...             gender_type                                        description                 channel_streaming
+10968        TV Show  LaLiga Top Moments  uninformed director  ...                  sports                                                NaN          hulu-movies-and-tv-shows
+10914          Movie                 Hud  uninformed director  ...  action>adventure>drama  Life is hard on a Texas ranch, and the owner i...          hulu-movies-and-tv-shows
+22088          Movie     ACT 2 - TITLE 6                    1  ...                  action                                                 1a  amazon-prime-movies-and-tv-shows
+11488          Movie         The Assault  uninformed director  ...         action>thriller  A woman and her best friend go on a crime spre...          hulu-movies-and-tv-shows
+22495          Movie    Last Action Hero       John McTiernan  ...           action>comedy         Don't miss this action-packed thrill ride!  amazon-prime-movies-and-tv-shows
+
+[5 rows x 11 columns]
+2025-08-20 12:49:54,731 - MyMovieMateLogger - INFO - user Query: tell me more about Last Action Hero movie
+2025-08-20 12:49:54,760 - MyMovieMateLogger - INFO - query embedding [-8.52093250e-02  3.42900073e-03 -1.13975108e-01 -1.14982063e-02
+  4.31266464e-02  2.92205457e-02  2.66334154e-02  8.74292850e-02
+ -2.24746671e-03  6.34536371e-02  6.96934387e-02  6.60415217e-02
+  2.02677096e-04  5.70834279e-02  5.44903055e-03  3.60220969e-02
+  6.32181540e-02 -2.25159150e-04 -2.99308449e-02 -4.24767658e-02
+  2.11357716e-02 -1.71741545e-02  1.67887788e-02  3.50654833e-02
+ -1.11872092e-01 -1.62260830e-02 -1.15834735e-02 -3.70022319e-02
+ -8.97962376e-02 -6.38594329e-02  3.10984068e-02 -9.39598586e-03
+  1.84118673e-02 -8.51792749e-03  5.75804338e-03 -3.23616131e-03
+  3.77473012e-02 -3.37826125e-02 -1.94327384e-02 -2.85525378e-02
+ -1.98099799e-02 -4.40009348e-02  3.23504955e-02 -2.40071211e-02
+  1.10756986e-01  6.98195945e-05 -7.36525655e-02 -9.07275006e-02
+  6.59463555e-02  4.55406345e-02 -6.15261681e-02  1.90688223e-02
+  1.24373613e-02 -6.56538904e-02  3.34194824e-02 -1.11886822e-01
+  3.44826058e-02 -6.64498731e-02  5.99769838e-02 -1.47660002e-02
+  7.39786476e-02 -4.66575287e-02 -1.15238493e-02 -2.71181725e-02
+  7.05218986e-02 -1.33782670e-01 -1.10333152e-02 -4.40037400e-02
+ -9.81440675e-03 -1.75013430e-02 -3.23757939e-02 -3.01538166e-02
+ -7.19945086e-03 -1.17852636e-01 -7.20187277e-02 -8.70212018e-02
+ -1.26132919e-02  1.05668325e-02 -3.07156276e-02  2.29681358e-02
+  3.82503532e-02 -1.16842240e-01 -6.47958666e-02  4.75037470e-02
+  1.68317817e-02  1.47459423e-02 -1.86710898e-02 -7.43200108e-02
+  4.91985644e-04  3.14768367e-02 -2.18118057e-02 -4.04990725e-02
+ -1.38297901e-02  1.16339877e-01 -1.96770374e-02 -3.46202590e-02
+ -1.82650909e-02 -5.98980160e-03 -1.33427214e-02  6.00420013e-02
+  6.47430122e-03 -7.33892620e-02  4.85866778e-02 -5.12455553e-02
+  1.31223142e-01 -1.21444324e-02  5.75297549e-02 -3.05187125e-02
+ -1.80182178e-02  2.85053626e-02 -7.45658427e-02 -9.64477062e-02
+ -2.98734941e-02  2.43126154e-02  1.47351891e-01  8.56616795e-02
+  3.36350799e-02  6.32170662e-02 -5.98294102e-02  1.11365179e-02
+  1.12231165e-01  4.06112857e-02 -4.25506383e-03  3.74505818e-02
+  1.35492841e-02 -8.47743824e-03  1.17834702e-01 -2.22286092e-33
+  8.08708463e-03 -7.11735636e-02  2.23133210e-02  4.97036129e-02
+ -3.13301533e-02  8.93047173e-03  4.72521484e-02  1.67094718e-03
+  9.58310068e-03  1.91494811e-03 -6.44765515e-03 -6.08038194e-02
+ -3.08463331e-02  2.63214763e-02 -4.74136993e-02  1.42472656e-02
+ -8.30142125e-02 -1.32359378e-02  7.65967071e-02  1.29557056e-02
+  1.31066879e-02  4.25835066e-02 -7.88657665e-02 -5.66709861e-02
+  1.20982500e-02  7.98182189e-02 -2.74645258e-02  6.50147349e-02
+  1.93644303e-03  1.94114854e-03  3.81080955e-02  6.73662648e-02
+  3.52860615e-02  6.82028383e-02  8.82729292e-02  4.50604595e-02
+ -3.09424233e-02 -3.67538445e-02 -4.08267230e-03  2.68711708e-02
+  2.01420523e-02  4.65641581e-02 -9.49040428e-02 -2.43936144e-02
+ -9.73152462e-03 -2.82690804e-02  5.29677980e-02  1.08989989e-02
+  8.82948935e-03  7.99468458e-02  4.35398193e-03  2.67476477e-02
+ -3.09450757e-02  1.66309644e-02 -5.88357449e-02  4.70282398e-02
+ -7.78776302e-04 -4.09479626e-02  8.17437917e-02 -5.07836714e-02
+  4.33794931e-02 -2.86919400e-02 -6.04809709e-02  2.72826720e-02
+ -6.44051433e-02 -4.27263509e-03 -4.32645157e-03  4.56852093e-02
+  4.16530818e-02  6.42173691e-03  3.09469202e-03 -2.64029461e-03
+  3.73719521e-02 -5.61507754e-02  4.95702624e-02 -1.76317859e-02
+  2.15814430e-02 -1.42014930e-02 -6.65384755e-02  1.85276624e-02
+ -2.90805455e-02  6.33218959e-02 -3.09554283e-02  3.64945531e-02
+ -2.04571988e-02 -2.34222412e-03  7.87533298e-02 -9.48135704e-02
+  1.20717352e-02 -3.05662546e-02 -4.30362448e-02 -9.16020498e-02
+  1.97027368e-03  3.12358458e-02  2.58582477e-02 -3.10776508e-34
+  3.99309397e-02  3.91588844e-02 -5.81743903e-02  2.26837792e-03
+  5.15204892e-02 -6.21365421e-02 -6.88480586e-02  1.03314504e-01
+  5.26424572e-02  3.23136747e-02 -9.68654267e-03 -2.83956807e-02
+  4.31171358e-02  1.85003821e-02  1.52489766e-01  1.92944834e-03
+  1.74081121e-02 -1.22394618e-02  4.55045030e-02  3.38294581e-02
+  2.54916511e-02 -1.05102472e-02 -4.45461422e-02 -6.02888241e-02
+  3.49269621e-02  2.40490725e-03 -2.96582244e-02 -5.53734694e-03
+ -3.96854505e-02 -1.18183538e-01  6.49367198e-02 -7.90455714e-02
+ -5.82254771e-03  7.87061304e-02 -5.76710887e-02  1.05110526e-01
+  3.34575772e-02  1.48483431e-02  3.32662389e-02  9.61021334e-03
+  7.39697590e-02 -6.42947927e-02  2.28567757e-02  6.35153800e-02
+  1.07417535e-02 -1.42700626e-02  6.88875839e-02  9.52133238e-02
+ -1.04414998e-02 -4.33673002e-02  1.50206322e-02 -2.98163574e-02
+ -3.40181845e-03 -7.49644637e-02  4.68191225e-03 -4.91774455e-02
+  3.29908393e-02  7.28267292e-03 -4.65812087e-02 -4.48361300e-02
+  2.82192566e-02  1.73113458e-02 -4.85979803e-02 -1.76995620e-02
+ -3.68548594e-02  3.76301892e-02 -3.99711877e-02 -2.17286292e-02
+ -6.67093769e-02 -2.13711709e-02 -1.02412077e-02 -1.14571936e-02
+ -9.41578969e-02  3.73781733e-02  2.83070933e-02 -6.15344234e-02
+ -3.70439030e-02 -4.23751352e-03  2.24471428e-02 -6.61402196e-02
+ -2.79288087e-02 -8.80794674e-02  2.71730553e-02  3.32754888e-02
+ -2.93374788e-02  1.04245365e-01 -1.43600965e-03 -2.34519374e-02
+  4.37543914e-02  3.39438468e-02 -8.17581490e-02 -2.36551583e-04
+  1.10857025e-01  3.53283877e-03 -5.75768650e-02 -1.55435220e-08
+  2.49282345e-02  6.22487441e-02 -1.34232063e-02 -7.61414319e-02
+ -3.83066870e-02  2.83800755e-02 -4.97740246e-02  5.57770319e-02
+  6.53415471e-02  1.11458234e-01  9.19252448e-03  5.41019328e-02
+ -6.46418950e-04 -6.55637607e-02 -3.30383703e-02  3.41017656e-02
+  4.30364683e-02 -7.42360130e-02  3.52154970e-02 -3.75311486e-02
+ -2.92037688e-02 -4.66278307e-02  3.61067615e-02 -1.05412900e-01
+  6.61483384e-04  7.71957710e-02 -4.71200049e-02 -7.10496074e-03
+ -9.87294968e-03  5.81374094e-02  4.79463525e-02  3.59473154e-02
+ -7.80525655e-02 -5.83364889e-02 -5.22812754e-02  1.95934856e-03
+  1.10751241e-01 -2.88856551e-02 -3.49175707e-02 -2.40925606e-02
+ -3.33580771e-03  3.91240306e-02  7.81345088e-03  2.33312063e-02
+  2.48457100e-02  8.28280374e-02  1.92104895e-02 -1.73377246e-01
+  1.82048324e-02 -2.33307965e-02 -1.25495438e-02 -5.09735830e-02
+ -5.54985367e-02  7.36022219e-02 -2.19406858e-02  3.90322655e-02
+ -2.54259668e-02  3.52046229e-02 -1.58915091e-02  1.08012315e-02
+  6.58609122e-02 -5.10771153e-03 -1.85905620e-02  6.35791793e-02]
+2025-08-20 12:49:54,786 - MyMovieMateLogger - INFO - scores [0.15049016 0.12233438 0.18124428 ... 0.31415468 0.20866436 0.30420363]
+2025-08-20 12:49:54,787 - MyMovieMateLogger - INFO - scores [22494 22495 17366 21492 10561]
+2025-08-20 12:49:54,794 - MyMovieMateLogger - INFO -       movie_or_serie                      title             director  ...              gender_type                                        description                 channel_streaming
+22494          Movie  Last Action Hero (4K UHD)       John McTiernan  ...  action>adventure>comedy         Don't miss this action-packed thrill ride!  amazon-prime-movies-and-tv-shows
+22495          Movie           Last Action Hero       John McTiernan  ...            action>comedy         Don't miss this action-packed thrill ride!  amazon-prime-movies-and-tv-shows
+17366          Movie                     Action             Sundar.C  ...             action>drama  An Indian army officer goes after the mastermi...  amazon-prime-movies-and-tv-shows
+21492          Movie            Any Last Words?        Vaughn Taylor  ...           action>western  Inspired by the life of Bat Masterson. After a...  amazon-prime-movies-and-tv-shows
+10561          Movie            The Last Castle  uninformed director  ...   action>adventure>drama  His service to his country made him a hero. On...          hulu-movies-and-tv-shows
+
+[5 rows x 11 columns]
+2025-08-20 12:53:33,420 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
+2025-08-20 12:55:22,548 - MyMovieMateLogger - INFO - data source config: {'name': '4ds', 'relative_path': 'data/4ds.csv'}
+2025-08-20 12:55:22,548 - MyMovieMateLogger - INFO - data source relative_path : data/4ds.csv
+2025-08-20 12:55:22,549 - MyMovieMateLogger - INFO - data source path: data/4ds.csv
+2025-08-20 12:55:22,681 - MyMovieMateLogger - INFO - data source data/4ds.csv read successfully. data frame info None
+2025-08-20 12:55:24,273 - MyMovieMateLogger - INFO - model all-MiniLM-L6-v2 initialized successfully
+2025-08-20 12:55:24,297 - MyMovieMateLogger - INFO - Embeddings prepared successfully
+2025-08-20 12:55:49,996 - MyMovieMateLogger - INFO - user Query: sugges me james bond movies
+2025-08-20 12:55:50,631 - MyMovieMateLogger - INFO - query embedding [-9.74700823e-02 -4.75342385e-02 -3.62940729e-02 -4.02058959e-02
+ -1.59412213e-02 -5.12717525e-03  1.05986401e-01  1.17644602e-02
+  6.02800697e-02 -7.63344858e-03 -1.12822847e-02  1.28397988e-02
+ -1.81918759e-02  6.96474612e-02 -5.27185388e-02  1.98357403e-02
+  9.13046449e-02  5.87620437e-02 -4.86145839e-02  2.65080892e-02
+  3.16111147e-02  8.16789269e-03  1.38207003e-02 -1.55037744e-02
+ -3.72431055e-02  2.77610850e-02  4.43521664e-02 -4.84795719e-02
+ -6.01458251e-02  2.14823894e-02 -2.75155653e-05 -6.28836825e-02
+ -5.11903279e-02  1.64428481e-03  4.51035090e-02 -2.32766028e-02
+ -1.12022227e-02 -5.81863895e-02  6.08854741e-03 -3.85268889e-02
+ -4.81432267e-02 -1.97037719e-02  3.84974144e-02  1.44821219e-02
+  5.61967976e-02 -6.06040694e-02 -5.15500344e-02 -2.53451113e-02
+  3.11766751e-02 -6.88471571e-02  5.57658437e-04  3.54159772e-02
+ -2.56107841e-02  3.08538266e-02  1.86204594e-02 -3.58685888e-02
+ -1.07724853e-01  2.39204429e-03  5.62609620e-02 -3.52417119e-02
+  1.96717232e-02 -2.56160204e-03  5.96345216e-03  1.03173992e-02
+ -3.84398573e-03  7.86652416e-02  5.79742454e-02  5.47595881e-02
+ -2.75220815e-02  4.36555445e-02 -4.04253192e-02 -7.05717783e-03
+  2.81263869e-02  3.54211442e-02  3.29578891e-02  2.37399861e-02
+ -5.92243485e-02  2.34609582e-02 -8.17891285e-02 -1.31623134e-01
+  1.21551258e-02 -1.51483700e-01 -6.61604851e-02  4.08619689e-03
+  3.47682275e-02  7.13693956e-03  3.68885100e-02 -1.16730370e-02
+ -5.39747104e-02  9.27979648e-02 -6.72237873e-02 -1.28560588e-02
+ -4.41695414e-02  1.86630283e-02 -6.40756562e-02 -7.09992200e-02
+ -4.08765338e-02  4.72229011e-02 -7.86260664e-02  9.48798060e-02
+ -4.44382094e-02 -1.24322334e-02 -2.73047928e-02  5.48027530e-02
+  1.12062939e-01 -2.43386272e-02  5.77807687e-02 -3.47651877e-02
+  8.80148541e-03 -2.08136514e-02 -4.56997044e-02  1.33405905e-03
+  1.17933797e-02  1.10225873e-02  1.22520514e-01 -3.86881344e-02
+  7.34601915e-02  2.20413413e-02 -7.29651703e-03  1.34302974e-02
+  3.83009166e-02  5.09108007e-02 -8.70771259e-02 -2.83579528e-03
+ -5.24369217e-02 -5.36169149e-02  1.71256736e-02 -5.16720317e-34
+ -1.82147846e-02 -5.86928464e-02  7.59587139e-02  3.10543794e-02
+ -2.90860776e-02 -9.39213205e-03 -1.62405781e-02  4.97483909e-02
+ -4.10010777e-02  4.02430594e-02 -2.29583737e-02 -8.44253227e-02
+ -4.82207760e-02 -5.90185151e-02  9.22437571e-03  4.78926189e-02
+  3.35188136e-02  1.68291572e-02  7.58000538e-02 -1.93572659e-02
+ -1.60260737e-01  3.18269841e-02  3.41133960e-02  2.84932973e-03
+ -7.81370103e-02 -1.02876415e-02  3.62134539e-02  1.08618271e-02
+  6.35010302e-02  2.85088625e-02  1.22268870e-02  5.30570820e-02
+  2.23158617e-02 -2.92018838e-02  7.71120191e-02  1.44785717e-02
+ -3.93530279e-02 -3.18192840e-02 -3.56616192e-02  3.55734602e-02
+ -3.41344737e-02  4.83305044e-02 -9.75356773e-02  4.78585530e-03
+ -1.04955435e-02  3.45706157e-02  8.25114548e-02  6.64912462e-02
+  1.82269495e-02  2.78819408e-02  3.18208076e-02  3.72902639e-02
+ -7.79082775e-02  2.96823587e-02 -8.45984928e-03  3.91856544e-02
+  4.81192581e-02 -3.35191116e-02 -1.26769030e-02 -4.54264618e-02
+ -6.27926514e-02 -3.79398279e-02 -8.45141783e-02 -5.07128984e-02
+ -2.26448029e-02  6.38140216e-02 -5.84331602e-02  1.22095505e-02
+ -1.02093957e-01  5.87206893e-02 -8.92222524e-02  8.20695050e-03
+ -3.95539701e-02 -4.44065258e-02  1.15076574e-02  3.98967788e-02
+  7.90828094e-03  3.77464332e-02 -1.03386335e-01  4.40218905e-03
+  1.04879420e-02  2.85448898e-02  3.70505676e-02  1.41069479e-02
+  1.21293860e-02 -2.72538681e-02  2.10526888e-03 -1.25584140e-01
+  1.62249744e-01  9.71943215e-02 -5.58035225e-02 -1.54195607e-01
+  2.59040147e-02 -1.02052279e-01 -3.22728269e-02 -2.14774848e-34
+ -9.92450397e-03 -5.04383408e-02 -4.39265594e-02  1.93396136e-02
+  9.79485363e-03  7.01849628e-03 -1.17833391e-01  3.91271822e-02
+  3.95659693e-02 -3.31868865e-02 -3.39453407e-02 -1.02066901e-04
+  9.94541943e-02 -1.34447962e-02  2.78326515e-02 -8.34884588e-03
+  3.13337334e-02 -7.97750894e-03  7.83751383e-02  3.41445319e-02
+  9.29650888e-02  1.31789353e-02  9.44865346e-02  2.28505842e-02
+ -8.09828192e-03  4.38871011e-02 -4.64698859e-02  8.17066953e-02
+  2.67356429e-02 -6.28750771e-03  9.86724645e-02 -6.58821734e-03
+ -4.43849638e-02 -5.97326737e-03 -1.18507102e-01  1.01572029e-01
+  8.85760859e-02  2.05808282e-02 -1.51727647e-02 -2.85482071e-02
+ -6.49299994e-02 -6.95814006e-03 -2.67679598e-02  7.39218816e-02
+  1.44786658e-02 -3.31294648e-02  1.43909035e-02  9.79268104e-02
+ -1.15952469e-01  4.44624992e-03 -9.94071290e-02  6.75586760e-02
+ -7.32245371e-02 -6.93577752e-02 -4.62014936e-02 -3.59658152e-02
+  1.33466618e-02 -2.27105375e-02  6.04464225e-02 -7.82497751e-04
+  1.02973059e-02  7.34313251e-03 -6.73834831e-02 -3.60890552e-02
+ -3.44394408e-02 -4.29496281e-02 -4.14651185e-02  1.13967983e-02
+ -8.56112503e-03 -3.67984958e-02 -5.20973094e-03 -4.36178632e-02
+ -6.24754317e-02  3.65752843e-03  2.49920832e-03 -5.68617173e-02
+  6.63183397e-03 -5.99130467e-02  1.31406775e-02 -5.62216975e-02
+ -4.69164504e-03  2.36278363e-02  2.25898623e-02  5.22177853e-02
+  6.53253123e-03  1.23957589e-01  7.79420957e-02  3.98297980e-02
+ -5.86736947e-03 -6.68258872e-03  2.06381064e-02  7.46560022e-02
+  4.71622497e-02  2.68358737e-02  2.11204439e-02 -1.65891922e-08
+ -1.10066570e-02  5.23129925e-02 -1.71634126e-02 -5.35191270e-03
+ -4.81410921e-02 -3.06476131e-02 -7.73761198e-02  6.13907389e-02
+  3.77311558e-02  2.64944285e-02  2.23015342e-02 -2.43103076e-02
+ -5.37262484e-02 -3.89681831e-02 -2.79118437e-02  8.44964981e-02
+  7.67389685e-03 -6.61022142e-02 -2.88170967e-02  2.14557163e-02
+  2.94119846e-02  2.50425600e-02  8.25065300e-02 -3.12921368e-02
+  2.45718788e-02 -3.26193832e-02  5.44206239e-02 -1.65789835e-02
+  7.07005858e-02  1.06513448e-01  4.43388484e-02 -3.21256486e-03
+  3.89670059e-02 -1.26029579e-02  2.59042298e-03  1.23569183e-02
+  2.67650466e-02  3.53154540e-02  6.37574270e-02  2.95089819e-02
+ -2.60136183e-02  7.90030286e-02 -7.22143799e-02  6.24298751e-02
+ -7.28885233e-02  3.94641832e-02  7.50720948e-02 -2.67903768e-02
+  9.24213615e-04 -3.21615711e-02  3.97664532e-02 -2.90385392e-02
+ -6.69425353e-03  5.71311191e-02  9.65725407e-02  3.25288139e-02
+  3.12905498e-02  3.97724621e-02 -6.84826151e-02  3.65618803e-03
+  5.14263660e-02 -5.30275032e-02  3.16356160e-02  1.25177857e-02]
+2025-08-20 12:55:50,666 - MyMovieMateLogger - INFO - scores [0.08875146 0.07624806 0.10656396 ... 0.23998563 0.12293352 0.2906857 ]
+2025-08-20 12:55:50,667 - MyMovieMateLogger - INFO - scores [22889 22863 10014  8316 22852]
+2025-08-20 12:55:50,678 - MyMovieMateLogger - INFO -       movie_or_serie                          title         director  ...                gender_type                                        description                 channel_streaming
+22889          Movie  Casino Royale (2006) (4K UHD)  Martin Campbell  ...     action>adventure>drama  Based on Ian Fleming's first 007 novel, James ...  amazon-prime-movies-and-tv-shows
+22863          Movie              Quantum of Solace     Marc Forster  ...                     action  HD. Seeking vengeance for his lover's death, J...  amazon-prime-movies-and-tv-shows
+10014          Movie        The World Is Not Enough    Michael Apted  ...           action>adventure  Greed, revenge, world domination: It's all in ...                     netflix-shows
+8316           Movie                      GoldenEye  Martin Campbell  ...           action>adventure  Pierce Brosnan takes his first turn as debonai...                     netflix-shows
+22852          Movie        The World Is Not Enough    Michael Apted  ...  action>adventure>suspense  Bond takes position as bodyguard of British oi...  amazon-prime-movies-and-tv-shows
+
+[5 rows x 11 columns]
+2025-08-20 12:56:21,275 - MyMovieMateLogger - INFO - user Query: thank you
+2025-08-20 12:56:21,294 - MyMovieMateLogger - INFO - query embedding [-7.62740970e-02 -1.05823027e-02  1.77656002e-02 -1.07065350e-01
+ -4.33454253e-02 -4.07148488e-02  2.49015745e-02  1.30365565e-02
+ -3.31027880e-02 -2.70425398e-02  2.45477594e-02  5.10118902e-02
+ -7.53757730e-02 -3.19005139e-02 -8.89550373e-02  1.30509868e-01
+  5.74174188e-02 -2.40418557e-02  1.49788205e-02 -3.05234157e-02
+ -9.44909528e-02  2.80521363e-02  1.17664775e-02  5.49003389e-03
+ -4.25156467e-02  4.63723503e-02  3.25604454e-02  3.84844355e-02
+  7.19695315e-02  4.00743680e-03 -1.58107758e-01  4.27347124e-02
+  5.36453091e-02  2.99358070e-02 -1.84839852e-02 -1.44156013e-02
+  8.06724001e-03 -1.33695891e-02  3.25991288e-02  3.50200683e-02
+ -1.45691708e-02  4.80540618e-02 -1.65860076e-02 -9.01229028e-03
+ -4.12437283e-02  6.82440624e-02 -6.33295067e-03 -2.14123428e-02
+ -1.00099416e-02  7.02673644e-02 -7.54823983e-02 -3.00015863e-02
+ -4.85653654e-02  3.64202133e-04  6.28684368e-03  9.73777846e-02
+ -1.05040781e-02 -6.09925203e-02  5.48194945e-02 -9.81333759e-03
+  4.12990712e-02  1.02048449e-01  3.14397588e-02  2.87904702e-02
+ -3.02596334e-02 -8.46350845e-03  2.93615628e-02 -5.29149584e-02
+  3.91082838e-02 -5.26723824e-02 -5.92142809e-03  6.11068942e-02
+ -3.79630476e-02  4.80625331e-02  1.93784218e-02  7.52574578e-02
+ -4.88442145e-02 -3.23878154e-02  5.64127006e-02 -1.88851655e-02
+ -4.14792337e-02  4.00749370e-02 -2.85892058e-02 -7.23397732e-02
+ -9.59960446e-02 -5.33737466e-02 -4.46283771e-03 -5.98149672e-02
+  4.76483218e-02  1.90824941e-02  1.02120293e-02  9.12211183e-03
+ -1.21933902e-02  4.39995378e-02 -9.86624956e-02 -3.94263752e-02
+  5.73996976e-02 -5.18076960e-03 -1.84220225e-02  2.22280607e-01
+  2.26785336e-02 -4.02629897e-02  2.29312051e-02  6.60427287e-02
+ -3.61080258e-03 -5.85346855e-02 -2.50847847e-03  5.08437380e-02
+ -3.54153141e-02 -6.18990660e-02 -6.89453213e-03  1.68028031e-03
+  5.20576201e-02  7.06881136e-02  7.31158629e-03  6.93578944e-02
+ -5.11256047e-03  5.41278534e-02  1.33925781e-01 -1.39383990e-02
+  4.92796563e-02 -7.05464627e-04 -4.07611066e-03 -2.89877113e-02
+ -7.04707801e-02 -1.23563707e-01  4.68760505e-02  7.93861569e-34
+  5.93136288e-02  3.64540927e-02  1.35320267e-02  3.64587232e-02
+  1.21693499e-01  9.89964139e-03 -1.99182797e-03 -4.17979341e-03
+ -2.62300465e-02  2.15255618e-02 -9.05765891e-02 -3.17968465e-02
+  7.78170070e-03 -2.59088669e-02 -3.49294320e-02 -6.17322046e-03
+  1.98205784e-02  6.91590309e-02 -7.20884232e-03  8.68478119e-02
+ -1.37959421e-02  2.10422073e-02  1.36943609e-02 -4.04977202e-02
+ -3.12859938e-02  7.42622139e-03  1.40140140e-02 -3.69906314e-02
+ -7.42813759e-03  1.69383623e-02 -5.71424291e-02  5.70807308e-02
+ -4.30194959e-02 -7.69466609e-02 -5.45517430e-02 -6.35572374e-02
+  4.06719297e-02  1.05537567e-02  1.92388911e-02  5.30734584e-02
+  4.82466258e-03  3.04883756e-02 -5.86414933e-02  4.46580611e-02
+ -6.05963767e-02  3.68209034e-02  2.17801910e-02  5.63827716e-02
+  1.17514394e-01 -9.57328081e-03 -3.36649418e-02 -1.52401524e-02
+ -4.14988808e-02  1.34006189e-02 -3.97211872e-02 -1.67154223e-02
+ -7.46074617e-02  6.77385777e-02 -1.19012629e-03  6.58250004e-02
+  5.54999411e-02  5.31709045e-02 -4.60126996e-02 -1.23651147e-01
+ -6.08295165e-02  2.44057924e-02 -4.09114407e-03  1.05123734e-02
+ -1.12217376e-02  2.17526518e-02 -5.61473221e-02  5.42127155e-02
+  8.37356225e-02  3.18444008e-03 -3.14702094e-02  1.03902854e-02
+ -5.82162198e-03 -4.34475541e-02  1.20899668e-02  1.05106821e-02
+  3.03311739e-02  5.31909540e-02  2.48314510e-03  2.69827154e-02
+  5.65514304e-02 -6.55472875e-02  2.24119648e-02 -4.38619256e-02
+  2.43601296e-03 -1.99823012e-03 -6.77834377e-02 -8.60429928e-02
+  4.04495075e-02  4.18171957e-02 -3.29200663e-02 -6.25277404e-34
+  4.19846214e-02  4.97048646e-02  1.14846863e-02  9.13437381e-02
+  1.39346709e-02  1.73272360e-02  6.40791096e-03  1.41879201e-01
+ -1.60829034e-02  8.05545151e-02  5.64571209e-02  3.53296250e-02
+ -6.30426854e-02 -5.65674230e-02 -1.67868529e-02  4.41282131e-02
+  7.87894279e-02 -1.00035174e-02 -1.10649556e-01 -5.46768904e-02
+ -5.92020676e-02  6.93250867e-03 -3.25381197e-02 -2.93314476e-02
+ -3.73862125e-02  3.71943787e-02  1.46689778e-02  3.60119753e-02
+  4.60699312e-02 -6.33219332e-02  6.39581308e-02 -3.02251875e-02
+ -7.41493404e-02  9.43086401e-04  1.17238974e-02  7.87243620e-02
+  9.15521756e-02  9.39066708e-03 -9.08719748e-03  2.09308565e-02
+  7.97902420e-02 -5.91123477e-03 -7.54352519e-03  2.94778123e-02
+  4.21846472e-02 -1.08599141e-01  9.72882733e-02  7.75125204e-03
+ -3.14791203e-02  8.98180436e-03  5.23495674e-03  2.65640095e-02
+ -3.81660648e-02 -1.70187224e-02 -3.26278969e-03 -3.77887785e-02
+  4.21643816e-02  1.42814200e-02  6.21239208e-02  1.10078426e-02
+ -7.35152289e-02  3.87248695e-02 -5.09874411e-02  2.65180580e-02
+  1.11700058e-01  8.43429100e-03  1.41915586e-02 -4.15584780e-02
+ -6.22848049e-02  2.80122124e-02 -2.15761992e-03 -1.92897357e-02
+ -9.93476138e-02 -2.04364740e-04  5.47731891e-02 -1.09157830e-01
+  2.71725692e-02  3.74061838e-02 -3.32666114e-02 -1.99860353e-02
+ -1.83684956e-02 -8.62028301e-02 -1.52441813e-03 -2.56737578e-03
+  8.18195343e-02 -2.83149583e-03  2.97343265e-02  2.63723992e-02
+  1.06970314e-02 -3.61494496e-02 -1.18156828e-01  9.99984443e-02
+ -5.51763251e-02 -2.29698848e-02 -2.63659079e-02 -2.51783359e-08
+  5.79966307e-02 -3.93327288e-02 -2.64490489e-03  1.95550453e-02
+  2.95103714e-02  7.37918168e-02  2.48590261e-02 -2.23335195e-02
+ -6.37087896e-02  8.26812759e-02  9.14212465e-02  1.11180898e-02
+  2.73443405e-02  9.41157490e-02 -3.80523577e-02 -1.38003513e-01
+ -3.45934113e-03  1.06941186e-01 -2.62374580e-02 -7.11150244e-02
+ -2.87095234e-02 -2.41607781e-02 -4.14036354e-03 -1.94834284e-02
+ -2.63171308e-02  1.71962194e-02 -1.01651279e-02  3.64433005e-02
+  3.98459751e-03  3.11750863e-02 -1.76845882e-02  5.24899401e-02
+  2.38889530e-02 -1.04511641e-02 -1.91349592e-02  4.75891456e-02
+ -2.73051094e-02 -2.16904958e-03  1.73484394e-03 -4.56332639e-02
+ -1.87313259e-02 -1.10120349e-01  4.16653901e-02 -3.57461497e-02
+ -5.29869981e-02 -5.05551770e-02  3.57067841e-03 -2.58214064e-02
+  9.13857762e-03 -3.12794484e-02  1.85054801e-02 -4.66667339e-02
+ -1.36450306e-02  8.74563307e-02 -2.23329570e-02  2.01033913e-02
+ -1.64980739e-02 -1.51777500e-02  4.57460061e-02  3.29993106e-02
+  1.22301109e-01  1.15095846e-01  3.08486633e-02  1.62935797e-02]
+2025-08-20 12:56:21,318 - MyMovieMateLogger - INFO - scores [ 0.00326692  0.00156925  0.01854035 ...  0.05449155  0.01694465
+ -0.04837602]
+2025-08-20 12:56:21,318 - MyMovieMateLogger - INFO - scores [16869 16868 17593 16860 16482]
+2025-08-20 12:56:21,327 - MyMovieMateLogger - INFO -       movie_or_serie                                              title             director  ...     gender_type                                        description                 channel_streaming
+16869          Movie  15-Minute Full Body Challenge I 6.0 Workout (w...  uninformed director  ...         fitness  The first of 2 full body workouts in Series 6....  amazon-prime-movies-and-tv-shows
+16868          Movie  15-Minute Full Body Challenge II 6.0 Workout (...  uninformed director  ...         fitness  The second of 2 full body workouts in Series 6...  amazon-prime-movies-and-tv-shows
+17593          Movie  15-Minute Total Body Tone-Up 8.0 Workout (with...  uninformed director  ...         fitness  Get stronger, more agile and toned-up by compl...  amazon-prime-movies-and-tv-shows
+16860          Movie  15-Minute Legs & Booty 8.0 Workout (with weights)  uninformed director  ...         fitness  An amazing workout to shape up your entire low...  amazon-prime-movies-and-tv-shows
+16482        TV Show                                   Barbie - Vlogger  uninformed director  ...  animation>kids  Hey everyone, welcome to my vlog! I share info...  amazon-prime-movies-and-tv-shows
+
+[5 rows x 11 columns]
+2025-08-20 12:56:47,975 - MyMovieMateLogger - INFO - user interrupt (signum:2 signame:SIGINT) received. exiting the program.
